@@ -1,0 +1,16 @@
+{
+  "name": "malicious-packages-test-repo",
+  "version": "1.0.0",
+  "description": "Test repo for malicious packages detection on DEV tenant",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "evil-package-test": "1.0.0",
+    "colors-extra": "1.0.1",
+    "node-fetch-retry-all": "1.5.0",
+    "lodash-utils-extra": "1.0.0",
+    "withdrawn-bounded-pkg": "1.5.0",
+    "lodash": "4.17.21",
+    "express": "4.18.2"
+  }
+}
